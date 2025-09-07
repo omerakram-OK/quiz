@@ -1,0 +1,1932 @@
+[{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b2442c"
+  },
+  "question_no": 1,
+  "question": "What is 12 + 7?",
+  "standard": "1",
+  "correct_answer": "19",
+  "type": "multiple",
+  "incorrect_answers": [
+    "18",
+    "20",
+    "21"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b2442d"
+  },
+  "question_no": 2,
+  "question": "What is 5 * 8?",
+  "standard": "1",
+  "correct_answer": "40",
+  "type": "multiple",
+  "incorrect_answers": [
+    "35",
+    "45",
+    "50"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b2442e"
+  },
+  "question_no": 3,
+  "question": "What is the square root of 64?",
+  "standard": "1",
+  "correct_answer": "8",
+  "type": "multiple",
+  "incorrect_answers": [
+    "6",
+    "10",
+    "7"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b2442f"
+  },
+  "question_no": 4,
+  "question": "What is the product of 14 and 6?",
+  "standard": "1",
+  "correct_answer": "84",
+  "type": "multiple",
+  "incorrect_answers": [
+    "80",
+    "90",
+    "75"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b24430"
+  },
+  "question_no": 5,
+  "question": "What is 15 - 8?",
+  "standard": "1",
+  "correct_answer": "7",
+  "type": "multiple",
+  "incorrect_answers": [
+    "6",
+    "8",
+    "9"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b24431"
+  },
+  "question_no": 6,
+  "question": "What is 8 * 6?",
+  "standard": "1",
+  "correct_answer": "48",
+  "type": "multiple",
+  "incorrect_answers": [
+    "45",
+    "50",
+    "40"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b24432"
+  },
+  "question_no": 7,
+  "question": "What is 6 + 19?",
+  "standard": "1",
+  "correct_answer": "25",
+  "type": "multiple",
+  "incorrect_answers": [
+    "24",
+    "26",
+    "30"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b24433"
+  },
+  "question_no": 8,
+  "question": "What is 17 * 3?",
+  "standard": "1",
+  "correct_answer": "51",
+  "type": "multiple",
+  "incorrect_answers": [
+    "50",
+    "52",
+    "48"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b24434"
+  },
+  "question_no": 9,
+  "question": "What is the area of a rectangle with length 10 and width 5?",
+  "standard": "1",
+  "correct_answer": "50",
+  "type": "multiple",
+  "incorrect_answers": [
+    "45",
+    "55",
+    "60"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b24435"
+  },
+  "question_no": 10,
+  "question": "What is the perimeter of a rectangle with length 8 and width 3?",
+  "standard": "1",
+  "correct_answer": "22",
+  "type": "multiple",
+  "incorrect_answers": [
+    "18",
+    "20",
+    "24"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b24436"
+  },
+  "question_no": 11,
+  "question": "What is 2^5?",
+  "standard": "1",
+  "correct_answer": "32",
+  "type": "multiple",
+  "incorrect_answers": [
+    "16",
+    "64",
+    "25"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b24437"
+  },
+  "question_no": 12,
+  "question": "What is the value of 3x + 5 = 20 when x = 5?",
+  "standard": "1",
+  "correct_answer": "20",
+  "type": "multiple",
+  "incorrect_answers": [
+    "15",
+    "25",
+    "30"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b24438"
+  },
+  "question_no": 13,
+  "question": "What is the sum of the angles in a triangle?",
+  "standard": "1",
+  "correct_answer": "180°",
+  "type": "multiple",
+  "incorrect_answers": [
+    "90°",
+    "360°",
+    "270°"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b24439"
+  },
+  "question_no": 14,
+  "question": "How many edges does a cube have?",
+  "standard": "1",
+  "correct_answer": "12",
+  "type": "multiple",
+  "incorrect_answers": [
+    "6",
+    "8",
+    "10"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b2443a"
+  },
+  "question_no": 15,
+  "question": "What is the value of pi to 2 decimal places?",
+  "standard": "1",
+  "correct_answer": "3.14",
+  "type": "multiple",
+  "incorrect_answers": [
+    "3.15",
+    "3.13",
+    "3.12"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b2443b"
+  },
+  "question_no": 16,
+  "question": "What is the next prime number after 11?",
+  "standard": "1",
+  "correct_answer": "13",
+  "type": "multiple",
+  "incorrect_answers": [
+    "12",
+    "14",
+    "15"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b2443c"
+  },
+  "question_no": 17,
+  "question": "What is the square of 15?",
+  "standard": "1",
+  "correct_answer": "225",
+  "type": "multiple",
+  "incorrect_answers": [
+    "200",
+    "250",
+    "275"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b2443d"
+  },
+  "question_no": 18,
+  "question": "How many sides does a hexagon have?",
+  "standard": "1",
+  "correct_answer": "6",
+  "type": "multiple",
+  "incorrect_answers": [
+    "4",
+    "5",
+    "7"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b2443e"
+  },
+  "question_no": 19,
+  "question": "What is the result of 30 divided by 5?",
+  "standard": "1",
+  "correct_answer": "6",
+  "type": "multiple",
+  "incorrect_answers": [
+    "5",
+    "4",
+    "7"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e35642b3e6d0b0b2443f"
+  },
+  "question_no": 20,
+  "question": "What is the value of 50 * 20?",
+  "standard": "1",
+  "correct_answer": "1000",
+  "type": "multiple",
+  "incorrect_answers": [
+    "900",
+    "800",
+    "1100"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24440"
+  },
+  "question_no": 1,
+  "question": "What is the derivative of x^2?",
+  "standard": "1",
+  "correct_answer": "2x",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x^2",
+    "x",
+    "2"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24441"
+  },
+  "question_no": 2,
+  "question": "What is the integral of 1/x?",
+  "standard": "1",
+  "correct_answer": "ln|x| + C",
+  "type": "multiple",
+  "incorrect_answers": [
+    "ln(x)",
+    "x + C",
+    "1/x + C"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24442"
+  },
+  "question_no": 3,
+  "question": "What is the value of the integral from 0 to 1 of e^x dx?",
+  "standard": "1",
+  "correct_answer": "e - 1",
+  "type": "multiple",
+  "incorrect_answers": [
+    "1",
+    "e",
+    "0"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24443"
+  },
+  "question_no": 4,
+  "question": "Solve for x: 2x^2 - 5x + 3 = 0",
+  "standard": "1",
+  "correct_answer": "x = (5 ± √(25 - 24)) / 4",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x = 1",
+    "x = -1",
+    "x = 3"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24444"
+  },
+  "question_no": 5,
+  "question": "What is the area of a circle with radius 5?",
+  "standard": "1",
+  "correct_answer": "25π",
+  "type": "multiple",
+  "incorrect_answers": [
+    "5π",
+    "10π",
+    "50π"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24445"
+  },
+  "question_no": 6,
+  "question": "If f(x) = x^3 + 2x, what is f'(x)?",
+  "standard": "1",
+  "correct_answer": "3x^2 + 2",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x^2 + 2",
+    "3x^2",
+    "x^3 + 2"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24446"
+  },
+  "question_no": 7,
+  "question": "Find the sum of the first 50 prime numbers.",
+  "standard": "1",
+  "correct_answer": "511",
+  "type": "multiple",
+  "incorrect_answers": [
+    "500",
+    "600",
+    "400"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24447"
+  },
+  "question_no": 8,
+  "question": "What is the inverse of the matrix [[1, 2], [3, 4]]?",
+  "standard": "1",
+  "correct_answer": "[-2, 1], [1.5, -0.5]",
+  "type": "multiple",
+  "incorrect_answers": [
+    [
+      "1, 0"
+    ],
+    [
+      "0, 1"
+    ],
+    [
+      "2, -1"
+    ]
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24448"
+  },
+  "question_no": 9,
+  "question": "What is the determinant of the matrix [[3, 4], [5, 6]]?",
+  "standard": "1",
+  "correct_answer": "-2",
+  "type": "multiple",
+  "incorrect_answers": [
+    "2",
+    "12",
+    "10"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24449"
+  },
+  "question_no": 10,
+  "question": "Solve for x: e^(2x) = 7",
+  "standard": "1",
+  "correct_answer": "x = ln(7)/2",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x = ln(7)",
+    "x = 7",
+    "x = 2ln(7)"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b2444a"
+  },
+  "question_no": 11,
+  "question": "What is the limit of (sin(x)/x) as x approaches 0?",
+  "standard": "1",
+  "correct_answer": "1",
+  "type": "multiple",
+  "incorrect_answers": [
+    "0",
+    "infinity",
+    "undefined"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b2444b"
+  },
+  "question_no": 12,
+  "question": "What is the value of the sum from n=1 to infinity of 1/n^2?",
+  "standard": "1",
+  "correct_answer": "π^2 / 6",
+  "type": "multiple",
+  "incorrect_answers": [
+    "π^2",
+    "6",
+    "1"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b2444c"
+  },
+  "question_no": 13,
+  "question": "What is the Laplace transform of e^(-2t)?",
+  "standard": "1",
+  "correct_answer": "1 / (s + 2)",
+  "type": "multiple",
+  "incorrect_answers": [
+    "1 / (s - 2)",
+    "1 / s",
+    "2 / s"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b2444d"
+  },
+  "question_no": 14,
+  "question": "Find the Taylor expansion of cos(x) at x = 0.",
+  "standard": "1",
+  "correct_answer": "1 - x^2 / 2! + x^4 / 4! - ...",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x^2 / 2! - x^4 / 4!",
+    "1 + x^2 / 2! + x^4 / 4!",
+    "1 - x + x^2"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b2444e"
+  },
+  "question_no": 15,
+  "question": "What is the eigenvalue of the matrix [[4, 1], [2, 3]]?",
+  "standard": "1",
+  "correct_answer": "5, 2",
+  "type": "multiple",
+  "incorrect_answers": [
+    "4, 3",
+    "3, 6",
+    "2, 4"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b2444f"
+  },
+  "question_no": 16,
+  "question": "Solve the system of equations: x + y = 10, x - y = 2",
+  "standard": "1",
+  "correct_answer": "x = 6, y = 4",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x = 5, y = 5",
+    "x = 4, y = 6",
+    "x = 7, y = 3"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24450"
+  },
+  "question_no": 17,
+  "question": "Find the length of the diagonal of a rectangle with sides 8 and 15.",
+  "standard": "1",
+  "correct_answer": "17",
+  "type": "multiple",
+  "incorrect_answers": [
+    "16",
+    "18",
+    "14"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24451"
+  },
+  "question_no": 18,
+  "question": "What is the value of pi to 10 decimal places?",
+  "standard": "1",
+  "correct_answer": "3.1415926535",
+  "type": "multiple",
+  "incorrect_answers": [
+    "3.141592653",
+    "3.14",
+    "3.1415926"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24452"
+  },
+  "question_no": 19,
+  "question": "How many ways can you arrange the letters of the word 'MATHEMATICS'?",
+  "standard": "1",
+  "correct_answer": "27720",
+  "type": "multiple",
+  "incorrect_answers": [
+    "1000",
+    "500",
+    "10000"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e36842b3e6d0b0b24453"
+  },
+  "question_no": 20,
+  "question": "Solve for x: log(x) = 2",
+  "standard": "1",
+  "correct_answer": "x = 100",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x = 10",
+    "x = 1000",
+    "x = 50"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24454"
+  },
+  "question_no": 1,
+  "question": "What is 7 + 7?",
+  "standard": "1",
+  "correct_answer": "14",
+  "type": "multiple",
+  "incorrect_answers": [
+    "14.0",
+    "12.0",
+    "15.0"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24455"
+  },
+  "question_no": 2,
+  "question": "What is 5 + 3?",
+  "standard": "1",
+  "correct_answer": "8",
+  "type": "multiple",
+  "incorrect_answers": [
+    "7",
+    "9",
+    "6"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24456"
+  },
+  "question_no": 3,
+  "question": "What is 9 - 4?",
+  "standard": "1",
+  "correct_answer": "5",
+  "type": "multiple",
+  "incorrect_answers": [
+    "4",
+    "3",
+    "6"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24457"
+  },
+  "question_no": 4,
+  "question": "What is 10 + 10?",
+  "standard": "1",
+  "correct_answer": "20",
+  "type": "multiple",
+  "incorrect_answers": [
+    "19",
+    "21",
+    "18"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24458"
+  },
+  "question_no": 5,
+  "question": "What is 6 * 2?",
+  "standard": "1",
+  "correct_answer": "12",
+  "type": "multiple",
+  "incorrect_answers": [
+    "10",
+    "11",
+    "13"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24459"
+  },
+  "question_no": 6,
+  "question": "What is 8 + 6?",
+  "standard": "1",
+  "correct_answer": "14",
+  "type": "multiple",
+  "incorrect_answers": [
+    "13",
+    "12",
+    "15"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b2445a"
+  },
+  "question_no": 7,
+  "question": "What is 15 - 5?",
+  "standard": "1",
+  "correct_answer": "10",
+  "type": "multiple",
+  "incorrect_answers": [
+    "12",
+    "14",
+    "9"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b2445b"
+  },
+  "question_no": 8,
+  "question": "What is 4 * 3?",
+  "standard": "1",
+  "correct_answer": "12",
+  "type": "multiple",
+  "incorrect_answers": [
+    "11",
+    "13",
+    "14"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b2445c"
+  },
+  "question_no": 9,
+  "question": "What is 7 + 2?",
+  "standard": "1",
+  "correct_answer": "9",
+  "type": "multiple",
+  "incorrect_answers": [
+    "8",
+    "10",
+    "11"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b2445d"
+  },
+  "question_no": 10,
+  "question": "What is 3 * 3?",
+  "standard": "1",
+  "correct_answer": "9",
+  "type": "multiple",
+  "incorrect_answers": [
+    "8",
+    "7",
+    "10"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b2445e"
+  },
+  "question_no": 11,
+  "question": "What is 20 - 4?",
+  "standard": "1",
+  "correct_answer": "16",
+  "type": "multiple",
+  "incorrect_answers": [
+    "15",
+    "14",
+    "17"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b2445f"
+  },
+  "question_no": 12,
+  "question": "What is 18 + 2?",
+  "standard": "1",
+  "correct_answer": "20",
+  "type": "multiple",
+  "incorrect_answers": [
+    "19",
+    "21",
+    "22"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24460"
+  },
+  "question_no": 13,
+  "question": "What is 4 + 6?",
+  "standard": "1",
+  "correct_answer": "10",
+  "type": "multiple",
+  "incorrect_answers": [
+    "9",
+    "11",
+    "12"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24461"
+  },
+  "question_no": 14,
+  "question": "What is 5 * 5?",
+  "standard": "1",
+  "correct_answer": "25",
+  "type": "multiple",
+  "incorrect_answers": [
+    "24",
+    "26",
+    "23"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24462"
+  },
+  "question_no": 15,
+  "question": "What is 12 - 8?",
+  "standard": "1",
+  "correct_answer": "4",
+  "type": "multiple",
+  "incorrect_answers": [
+    "5",
+    "3",
+    "6"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24463"
+  },
+  "question_no": 16,
+  "question": "What is 9 + 7?",
+  "standard": "1",
+  "correct_answer": "16",
+  "type": "multiple",
+  "incorrect_answers": [
+    "15",
+    "17",
+    "18"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24464"
+  },
+  "question_no": 17,
+  "question": "What is 8 - 3?",
+  "standard": "1",
+  "correct_answer": "5",
+  "type": "multiple",
+  "incorrect_answers": [
+    "4",
+    "6",
+    "7"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24465"
+  },
+  "question_no": 18,
+  "question": "What is 14 + 2?",
+  "standard": "1",
+  "correct_answer": "16",
+  "type": "multiple",
+  "incorrect_answers": [
+    "15",
+    "17",
+    "18"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24466"
+  },
+  "question_no": 19,
+  "question": "What is 3 + 6?",
+  "standard": "1",
+  "correct_answer": "9",
+  "type": "multiple",
+  "incorrect_answers": [
+    "8",
+    "7",
+    "10"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67c8e37f42b3e6d0b0b24467"
+  },
+  "question_no": 20,
+  "question": "What is 11 - 5?",
+  "standard": "1",
+  "correct_answer": "6",
+  "type": "multiple",
+  "incorrect_answers": [
+    "5",
+    "7",
+    "8"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b2e"
+  },
+  "question_no": 1,
+  "question": "What is 12 + 7?",
+  "standard": "2",
+  "correct_answer": "19",
+  "type": "multiple",
+  "incorrect_answers": [
+    "18",
+    "20",
+    "21"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b2f"
+  },
+  "question_no": 2,
+  "question": "What is 5 * 8?",
+  "standard": "2",
+  "correct_answer": "40",
+  "type": "multiple",
+  "incorrect_answers": [
+    "35",
+    "45",
+    "50"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b30"
+  },
+  "question_no": 3,
+  "question": "What is the square root of 64?",
+  "standard": "2",
+  "correct_answer": "8",
+  "type": "multiple",
+  "incorrect_answers": [
+    "6",
+    "10",
+    "7"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b31"
+  },
+  "question_no": 4,
+  "question": "What is the product of 14 and 6?",
+  "standard": "2",
+  "correct_answer": "84",
+  "type": "multiple",
+  "incorrect_answers": [
+    "80",
+    "90",
+    "75"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b32"
+  },
+  "question_no": 5,
+  "question": "What is 15 - 8?",
+  "standard": "2",
+  "correct_answer": "7",
+  "type": "multiple",
+  "incorrect_answers": [
+    "6",
+    "8",
+    "9"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b33"
+  },
+  "question_no": 6,
+  "question": "What is 8 * 6?",
+  "standard": "2",
+  "correct_answer": "48",
+  "type": "multiple",
+  "incorrect_answers": [
+    "45",
+    "50",
+    "40"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b34"
+  },
+  "question_no": 7,
+  "question": "What is 6 + 19?",
+  "standard": "2",
+  "correct_answer": "25",
+  "type": "multiple",
+  "incorrect_answers": [
+    "24",
+    "26",
+    "30"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b35"
+  },
+  "question_no": 8,
+  "question": "What is 17 * 3?",
+  "standard": "2",
+  "correct_answer": "51",
+  "type": "multiple",
+  "incorrect_answers": [
+    "50",
+    "52",
+    "48"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b36"
+  },
+  "question_no": 9,
+  "question": "What is the area of a rectangle with length 10 and width 5?",
+  "standard": "2",
+  "correct_answer": "50",
+  "type": "multiple",
+  "incorrect_answers": [
+    "45",
+    "55",
+    "60"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b37"
+  },
+  "question_no": 10,
+  "question": "What is the perimeter of a rectangle with length 8 and width 3?",
+  "standard": "2",
+  "correct_answer": "22",
+  "type": "multiple",
+  "incorrect_answers": [
+    "18",
+    "20",
+    "24"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b38"
+  },
+  "question_no": 11,
+  "question": "What is 2^5?",
+  "standard": "2",
+  "correct_answer": "32",
+  "type": "multiple",
+  "incorrect_answers": [
+    "16",
+    "64",
+    "25"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b39"
+  },
+  "question_no": 12,
+  "question": "What is the value of 3x + 5 = 20 when x = 5?",
+  "standard": "2",
+  "correct_answer": "20",
+  "type": "multiple",
+  "incorrect_answers": [
+    "15",
+    "25",
+    "30"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b3a"
+  },
+  "question_no": 13,
+  "question": "What is the sum of the angles in a triangle?",
+  "standard": "2",
+  "correct_answer": "180°",
+  "type": "multiple",
+  "incorrect_answers": [
+    "90°",
+    "360°",
+    "270°"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b3b"
+  },
+  "question_no": 14,
+  "question": "How many edges does a cube have?",
+  "standard": "2",
+  "correct_answer": "12",
+  "type": "multiple",
+  "incorrect_answers": [
+    "6",
+    "8",
+    "10"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b3c"
+  },
+  "question_no": 15,
+  "question": "What is the value of pi to 2 decimal places?",
+  "standard": "2",
+  "correct_answer": "3.14",
+  "type": "multiple",
+  "incorrect_answers": [
+    "3.15",
+    "3.13",
+    "3.12"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b3d"
+  },
+  "question_no": 16,
+  "question": "What is the next prime number after 11?",
+  "standard": "2",
+  "correct_answer": "13",
+  "type": "multiple",
+  "incorrect_answers": [
+    "12",
+    "14",
+    "15"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b3e"
+  },
+  "question_no": 17,
+  "question": "What is the square of 15?",
+  "standard": "2",
+  "correct_answer": "225",
+  "type": "multiple",
+  "incorrect_answers": [
+    "200",
+    "250",
+    "275"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b3f"
+  },
+  "question_no": 18,
+  "question": "How many sides does a hexagon have?",
+  "standard": "2",
+  "correct_answer": "6",
+  "type": "multiple",
+  "incorrect_answers": [
+    "4",
+    "5",
+    "7"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b40"
+  },
+  "question_no": 19,
+  "question": "What is the result of 30 divided by 5?",
+  "standard": "2",
+  "correct_answer": "6",
+  "type": "multiple",
+  "incorrect_answers": [
+    "5",
+    "4",
+    "7"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b41"
+  },
+  "question_no": 20,
+  "question": "What is the value of 50 * 20?",
+  "standard": "2",
+  "correct_answer": "1000",
+  "type": "multiple",
+  "incorrect_answers": [
+    "900",
+    "800",
+    "1100"
+  ],
+  "difficulty": "medium"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b42"
+  },
+  "question_no": 1,
+  "question": "What is the derivative of x^2?",
+  "standard": "2",
+  "correct_answer": "2x",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x^2",
+    "x",
+    "2"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b43"
+  },
+  "question_no": 2,
+  "question": "What is the integral of 1/x?",
+  "standard": "2",
+  "correct_answer": "ln|x| + C",
+  "type": "multiple",
+  "incorrect_answers": [
+    "ln(x)",
+    "x + C",
+    "1/x + C"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b44"
+  },
+  "question_no": 3,
+  "question": "What is the value of the integral from 0 to 1 of e^x dx?",
+  "standard": "2",
+  "correct_answer": "e - 1",
+  "type": "multiple",
+  "incorrect_answers": [
+    "1",
+    "e",
+    "0"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b45"
+  },
+  "question_no": 4,
+  "question": "Solve for x: 2x^2 - 5x + 3 = 0",
+  "standard": "2",
+  "correct_answer": "x = (5 ± √(25 - 24)) / 4",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x = 1",
+    "x = -1",
+    "x = 3"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b46"
+  },
+  "question_no": 5,
+  "question": "What is the area of a circle with radius 5?",
+  "standard": "2",
+  "correct_answer": "25π",
+  "type": "multiple",
+  "incorrect_answers": [
+    "5π",
+    "10π",
+    "50π"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b47"
+  },
+  "question_no": 6,
+  "question": "If f(x) = x^3 + 2x, what is f'(x)?",
+  "standard": "2",
+  "correct_answer": "3x^2 + 2",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x^2 + 2",
+    "3x^2",
+    "x^3 + 2"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b48"
+  },
+  "question_no": 7,
+  "question": "Find the sum of the first 50 prime numbers.",
+  "standard": "2",
+  "correct_answer": "511",
+  "type": "multiple",
+  "incorrect_answers": [
+    "500",
+    "600",
+    "400"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b49"
+  },
+  "question_no": 8,
+  "question": "What is the inverse of the matrix [[1, 2], [3, 4]]?",
+  "standard": "2",
+  "correct_answer": "[-2, 1], [1.5, -0.5]",
+  "type": "multiple",
+  "incorrect_answers": [
+    [
+      "1, 0"
+    ],
+    [
+      "0, 1"
+    ],
+    [
+      "2, -1"
+    ]
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b4a"
+  },
+  "question_no": 9,
+  "question": "What is the determinant of the matrix [[3, 4], [5, 6]]?",
+  "standard": "2",
+  "correct_answer": "-2",
+  "type": "multiple",
+  "incorrect_answers": [
+    "2",
+    "12",
+    "10"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b4b"
+  },
+  "question_no": 10,
+  "question": "Solve for x: e^(2x) = 7",
+  "standard": "2",
+  "correct_answer": "x = ln(7)/2",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x = ln(7)",
+    "x = 7",
+    "x = 2ln(7)"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b4c"
+  },
+  "question_no": 11,
+  "question": "What is the limit of (sin(x)/x) as x approaches 0?",
+  "standard": "2",
+  "correct_answer": "1",
+  "type": "multiple",
+  "incorrect_answers": [
+    "0",
+    "infinity",
+    "undefined"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b4d"
+  },
+  "question_no": 12,
+  "question": "What is the value of the sum from n=1 to infinity of 1/n^2?",
+  "standard": "2",
+  "correct_answer": "π^2 / 6",
+  "type": "multiple",
+  "incorrect_answers": [
+    "π^2",
+    "6",
+    "1"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b4e"
+  },
+  "question_no": 13,
+  "question": "What is the Laplace transform of e^(-2t)?",
+  "standard": "2",
+  "correct_answer": "1 / (s + 2)",
+  "type": "multiple",
+  "incorrect_answers": [
+    "1 / (s - 2)",
+    "1 / s",
+    "2 / s"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b4f"
+  },
+  "question_no": 14,
+  "question": "Find the Taylor expansion of cos(x) at x = 0.",
+  "standard": "2",
+  "correct_answer": "1 - x^2 / 2! + x^4 / 4! - ...",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x^2 / 2! - x^4 / 4!",
+    "1 + x^2 / 2! + x^4 / 4!",
+    "1 - x + x^2"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b50"
+  },
+  "question_no": 15,
+  "question": "What is the eigenvalue of the matrix [[4, 1], [2, 3]]?",
+  "standard": "2",
+  "correct_answer": "5, 2",
+  "type": "multiple",
+  "incorrect_answers": [
+    "4, 3",
+    "3, 6",
+    "2, 4"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b51"
+  },
+  "question_no": 16,
+  "question": "Solve the system of equations: x + y = 10, x - y = 2",
+  "standard": "2",
+  "correct_answer": "x = 6, y = 4",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x = 5, y = 5",
+    "x = 4, y = 6",
+    "x = 7, y = 3"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b52"
+  },
+  "question_no": 17,
+  "question": "Find the length of the diagonal of a rectangle with sides 8 and 15.",
+  "standard": "2",
+  "correct_answer": "17",
+  "type": "multiple",
+  "incorrect_answers": [
+    "16",
+    "18",
+    "14"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b53"
+  },
+  "question_no": 18,
+  "question": "What is the value of pi to 10 decimal places?",
+  "standard": "2",
+  "correct_answer": "3.1415926535",
+  "type": "multiple",
+  "incorrect_answers": [
+    "3.141592653",
+    "3.14",
+    "3.1415926"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b54"
+  },
+  "question_no": 19,
+  "question": "How many ways can you arrange the letters of the word 'MATHEMATICS'?",
+  "standard": "2",
+  "correct_answer": "27720",
+  "type": "multiple",
+  "incorrect_answers": [
+    "1000",
+    "500",
+    "10000"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b55"
+  },
+  "question_no": 20,
+  "question": "Solve for x: log(x) = 2",
+  "standard": "2",
+  "correct_answer": "x = 100",
+  "type": "multiple",
+  "incorrect_answers": [
+    "x = 10",
+    "x = 1000",
+    "x = 50"
+  ],
+  "difficulty": "hard"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b56"
+  },
+  "question_no": 1,
+  "question": "What is 7 + 7?",
+  "standard": "2",
+  "correct_answer": "14",
+  "type": "multiple",
+  "incorrect_answers": [
+    "14.0",
+    "12.0",
+    "15.0"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b57"
+  },
+  "question_no": 2,
+  "question": "What is 5 + 3?",
+  "standard": "2",
+  "correct_answer": "8",
+  "type": "multiple",
+  "incorrect_answers": [
+    "7",
+    "9",
+    "6"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b58"
+  },
+  "question_no": 3,
+  "question": "What is 9 - 4?",
+  "standard": "2",
+  "correct_answer": "5",
+  "type": "multiple",
+  "incorrect_answers": [
+    "4",
+    "3",
+    "6"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b59"
+  },
+  "question_no": 4,
+  "question": "What is 10 + 10?",
+  "standard": "2",
+  "correct_answer": "20",
+  "type": "multiple",
+  "incorrect_answers": [
+    "19",
+    "21",
+    "18"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b5a"
+  },
+  "question_no": 5,
+  "question": "What is 6 * 2?",
+  "standard": "2",
+  "correct_answer": "12",
+  "type": "multiple",
+  "incorrect_answers": [
+    "10",
+    "11",
+    "13"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b5b"
+  },
+  "question_no": 6,
+  "question": "What is 8 + 6?",
+  "standard": "2",
+  "correct_answer": "14",
+  "type": "multiple",
+  "incorrect_answers": [
+    "13",
+    "12",
+    "15"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b5c"
+  },
+  "question_no": 7,
+  "question": "What is 15 - 5?",
+  "standard": "2",
+  "correct_answer": "10",
+  "type": "multiple",
+  "incorrect_answers": [
+    "12",
+    "14",
+    "9"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b5d"
+  },
+  "question_no": 8,
+  "question": "What is 4 * 3?",
+  "standard": "2",
+  "correct_answer": "12",
+  "type": "multiple",
+  "incorrect_answers": [
+    "11",
+    "13",
+    "14"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b5e"
+  },
+  "question_no": 9,
+  "question": "What is 7 + 2?",
+  "standard": "2",
+  "correct_answer": "9",
+  "type": "multiple",
+  "incorrect_answers": [
+    "8",
+    "10",
+    "11"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b5f"
+  },
+  "question_no": 10,
+  "question": "What is 3 * 3?",
+  "standard": "2",
+  "correct_answer": "9",
+  "type": "multiple",
+  "incorrect_answers": [
+    "8",
+    "7",
+    "10"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b60"
+  },
+  "question_no": 11,
+  "question": "What is 20 - 4?",
+  "standard": "2",
+  "correct_answer": "16",
+  "type": "multiple",
+  "incorrect_answers": [
+    "15",
+    "14",
+    "17"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b61"
+  },
+  "question_no": 12,
+  "question": "What is 18 + 2?",
+  "standard": "2",
+  "correct_answer": "20",
+  "type": "multiple",
+  "incorrect_answers": [
+    "19",
+    "21",
+    "22"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b62"
+  },
+  "question_no": 13,
+  "question": "What is 4 + 6?",
+  "standard": "2",
+  "correct_answer": "10",
+  "type": "multiple",
+  "incorrect_answers": [
+    "9",
+    "11",
+    "12"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b63"
+  },
+  "question_no": 14,
+  "question": "What is 5 * 5?",
+  "standard": "2",
+  "correct_answer": "25",
+  "type": "multiple",
+  "incorrect_answers": [
+    "24",
+    "26",
+    "23"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b64"
+  },
+  "question_no": 15,
+  "question": "What is 12 - 8?",
+  "standard": "2",
+  "correct_answer": "4",
+  "type": "multiple",
+  "incorrect_answers": [
+    "5",
+    "3",
+    "6"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b65"
+  },
+  "question_no": 16,
+  "question": "What is 9 + 7?",
+  "standard": "2",
+  "correct_answer": "16",
+  "type": "multiple",
+  "incorrect_answers": [
+    "15",
+    "17",
+    "18"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b66"
+  },
+  "question_no": 17,
+  "question": "What is 8 - 3?",
+  "standard": "2",
+  "correct_answer": "5",
+  "type": "multiple",
+  "incorrect_answers": [
+    "4",
+    "6",
+    "7"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b67"
+  },
+  "question_no": 18,
+  "question": "What is 14 + 2?",
+  "standard": "2",
+  "correct_answer": "16",
+  "type": "multiple",
+  "incorrect_answers": [
+    "15",
+    "17",
+    "18"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b68"
+  },
+  "question_no": 19,
+  "question": "What is 3 + 6?",
+  "standard": "2",
+  "correct_answer": "9",
+  "type": "multiple",
+  "incorrect_answers": [
+    "8",
+    "7",
+    "10"
+  ],
+  "difficulty": "easy"
+},
+{
+  "_id": {
+    "$oid": "67d6397c58a9a2cdca185b69"
+  },
+  "question_no": 20,
+  "question": "What is 11 - 5?",
+  "standard": "2",
+  "correct_answer": "6",
+  "type": "multiple",
+  "incorrect_answers": [
+    "5",
+    "7",
+    "8"
+  ],
+  "difficulty": "easy"
+}]

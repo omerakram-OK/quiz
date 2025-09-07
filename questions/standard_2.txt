@@ -1,0 +1,904 @@
+standard 2
+
+[
+  {
+     
+    "question_no": 1,
+    "question": "What is 15 - 8?",
+    "standard": "2",
+    "correct_answer": "7",
+    "type": "multiple",
+    "incorrect_answers": ["6", "5", "9"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 2,
+    "question": "What is 8 + 6?",
+    "standard": "2",
+    "correct_answer": "14",
+    "type": "multiple",
+    "incorrect_answers": ["12", "10", "16"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 3,
+    "question": "What is 10 x 2?",
+    "standard": "2",
+    "correct_answer": "20",
+    "type": "multiple",
+    "incorrect_answers": ["18", "22", "15"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 4,
+    "question": "What is 12 ÷ 3?",
+    "standard": "2",
+    "correct_answer": "4",
+    "type": "multiple",
+    "incorrect_answers": ["5", "3", "6"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 5,
+    "question": "What is the sum of 3 and 5?",
+    "standard": "2",
+    "correct_answer": "8",
+    "type": "multiple",
+    "incorrect_answers": ["6", "9", "7"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 6,
+    "question": "If you have 7 apples and get 3 more, how many apples do you have?",
+    "standard": "2",
+    "correct_answer": "10",
+    "type": "multiple",
+    "incorrect_answers": ["8", "12", "9"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 7,
+    "question": "What is 9 + 5?",
+    "standard": "2",
+    "correct_answer": "14",
+    "type": "multiple",
+    "incorrect_answers": ["12", "16", "13"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 8,
+    "question": "If you have 12 pencils and give away 4, how many pencils are left?",
+    "standard": "2",
+    "correct_answer": "8",
+    "type": "multiple",
+    "incorrect_answers": ["6", "7", "10"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 9,
+    "question": "What is 6 x 3?",
+    "standard": "2",
+    "correct_answer": "18",
+    "type": "multiple",
+    "incorrect_answers": ["20", "21", "16"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 10,
+    "question": "What is 18 ÷ 2?",
+    "standard": "2",
+    "correct_answer": "9",
+    "type": "multiple",
+    "incorrect_answers": ["7", "8", "6"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 11,
+    "question": "A basket has 5 red apples and 6 green apples. How many apples are in the basket?",
+    "standard": "2",
+    "correct_answer": "11",
+    "type": "multiple",
+    "incorrect_answers": ["10", "12", "9"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 12,
+    "question": "If you buy 2 packets of candies and each packet contains 6 candies, how many candies do you have?",
+    "standard": "2",
+    "correct_answer": "12",
+    "type": "multiple",
+    "incorrect_answers": ["14", "10", "8"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 13,
+    "question": "What is 13 - 4?",
+    "standard": "2",
+    "correct_answer": "9",
+    "type": "multiple",
+    "incorrect_answers": ["8", "7", "10"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 14,
+    "question": "What is the result of 11 + 7?",
+    "standard": "2",
+    "correct_answer": "18",
+    "type": "multiple",
+    "incorrect_answers": ["16", "20", "19"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 15,
+    "question": "What is the difference between 10 and 2?",
+    "standard": "2",
+    "correct_answer": "8",
+    "type": "multiple",
+    "incorrect_answers": ["6", "7", "9"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 16,
+    "question": "If you have 3 pencils and buy 2 more, how many pencils do you have?",
+    "standard": "2",
+    "correct_answer": "5",
+    "type": "multiple",
+    "incorrect_answers": ["4", "6", "3"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 17,
+    "question": "What is 5 x 5?",
+    "standard": "2",
+    "correct_answer": "25",
+    "type": "multiple",
+    "incorrect_answers": ["20", "30", "15"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 18,
+    "question": "What is 14 ÷ 7?",
+    "standard": "2",
+    "correct_answer": "2",
+    "type": "multiple",
+    "incorrect_answers": ["3", "5", "1"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 19,
+    "question": "If there are 4 oranges in a basket and you pick 2, how many are left?",
+    "standard": "2",
+    "correct_answer": "2",
+    "type": "multiple",
+    "incorrect_answers": ["3", "1", "4"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 20,
+    "question": "What is 7 + 3?",
+    "standard": "2",
+    "correct_answer": "10",
+    "type": "multiple",
+    "incorrect_answers": ["9", "12", "8"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 21,
+    "question": "How many sides does a triangle have?",
+    "standard": "2",
+    "correct_answer": "3",
+    "type": "multiple",
+    "incorrect_answers": ["4", "2", "5"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 22,
+    "question": "What is the sum of 4 + 4?",
+    "standard": "2",
+    "correct_answer": "8",
+    "type": "multiple",
+    "incorrect_answers": ["7", "9", "6"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 23,
+    "question": "How many legs does a spider have?",
+    "standard": "2",
+    "correct_answer": "8",
+    "type": "multiple",
+    "incorrect_answers": ["6", "10", "12"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 24,
+    "question": "What is 6 + 7?",
+    "standard": "2",
+    "correct_answer": "13",
+    "type": "multiple",
+    "incorrect_answers": ["14", "12", "15"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 25,
+    "question": "How many days are in a week?",
+    "standard": "2",
+    "correct_answer": "7",
+    "type": "multiple",
+    "incorrect_answers": ["5", "6", "8"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 26,
+    "question": "What is 3 x 4?",
+    "standard": "2",
+    "correct_answer": "12",
+    "type": "multiple",
+    "incorrect_answers": ["10", "14", "16"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 27,
+    "question": "How many months are in a year?",
+    "standard": "2",
+    "correct_answer": "12",
+    "type": "multiple",
+    "incorrect_answers": ["10", "11", "13"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 28,
+    "question": "What is 11 - 5?",
+    "standard": "2",
+    "correct_answer": "6",
+    "type": "multiple",
+    "incorrect_answers": ["7", "5", "4"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 29,
+    "question": "What is 20 ÷ 4?",
+    "standard": "2",
+    "correct_answer": "5",
+    "type": "multiple",
+    "incorrect_answers": ["6", "4", "3"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 30,
+    "question": "How many wheels does a bicycle have?",
+    "standard": "2",
+    "correct_answer": "2",
+    "type": "multiple",
+    "incorrect_answers": ["3", "4", "1"],
+    "difficulty": "easy"
+  },
+  {
+     
+    "question_no": 1,
+    "question": "What is 18 - 7?",
+    "standard": "2",
+    "correct_answer": "11",
+    "type": "multiple",
+    "incorrect_answers": ["9", "12", "10"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 2,
+    "question": "What is 7 + 12?",
+    "standard": "2",
+    "correct_answer": "19",
+    "type": "multiple",
+    "incorrect_answers": ["17", "21", "18"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 3,
+    "question": "What is 8 x 4?",
+    "standard": "2",
+    "correct_answer": "32",
+    "type": "multiple",
+    "incorrect_answers": ["30", "28", "34"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 4,
+    "question": "What is 56 ÷ 7?",
+    "standard": "2",
+    "correct_answer": "8",
+    "type": "multiple",
+    "incorrect_answers": ["6", "9", "7"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 5,
+    "question": "A baker has 35 cupcakes. He sells 13. How many cupcakes does he have left?",
+    "standard": "2",
+    "correct_answer": "22",
+    "type": "multiple",
+    "incorrect_answers": ["20", "18", "25"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 6,
+    "question": "What is the sum of 19 and 23?",
+    "standard": "2",
+    "correct_answer": "42",
+    "type": "multiple",
+    "incorrect_answers": ["40", "41", "43"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 7,
+    "question": "What is 13 x 3?",
+    "standard": "2",
+    "correct_answer": "39",
+    "type": "multiple",
+    "incorrect_answers": ["36", "40", "38"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 8,
+    "question": "If you buy 4 books, each costing $5, how much do you spend in total?",
+    "standard": "2",
+    "correct_answer": "20",
+    "type": "multiple",
+    "incorrect_answers": ["18", "22", "25"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 9,
+    "question": "What is 24 ÷ 6?",
+    "standard": "2",
+    "correct_answer": "4",
+    "type": "multiple",
+    "incorrect_answers": ["5", "6", "7"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 10,
+    "question": "What is the difference between 40 and 17?",
+    "standard": "2",
+    "correct_answer": "23",
+    "type": "multiple",
+    "incorrect_answers": ["25", "22", "24"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 11,
+    "question": "There are 6 baskets of apples. Each basket contains 5 apples. How many apples are there in total?",
+    "standard": "2",
+    "correct_answer": "30",
+    "type": "multiple",
+    "incorrect_answers": ["32", "28", "33"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 12,
+    "question": "What is 3 x 6 + 2?",
+    "standard": "2",
+    "correct_answer": "20",
+    "type": "multiple",
+    "incorrect_answers": ["18", "22", "21"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 13,
+    "question": "What is the product of 8 and 5?",
+    "standard": "2",
+    "correct_answer": "40",
+    "type": "multiple",
+    "incorrect_answers": ["35", "38", "42"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 14,
+    "question": "What is 45 ÷ 5?",
+    "standard": "2",
+    "correct_answer": "9",
+    "type": "multiple",
+    "incorrect_answers": ["8", "10", "7"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 15,
+    "question": "A school has 120 students. 36 students are absent today. How many students are present?",
+    "standard": "2",
+    "correct_answer": "84",
+    "type": "multiple",
+    "incorrect_answers": ["80", "90", "85"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 16,
+    "question": "What is 15 + 36?",
+    "standard": "2",
+    "correct_answer": "51",
+    "type": "multiple",
+    "incorrect_answers": ["50", "53", "52"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 17,
+    "question": "What is 9 x 7?",
+    "standard": "2",
+    "correct_answer": "63",
+    "type": "multiple",
+    "incorrect_answers": ["60", "62", "64"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 18,
+    "question": "What is 30 ÷ 5?",
+    "standard": "2",
+    "correct_answer": "6",
+    "type": "multiple",
+    "incorrect_answers": ["5", "7", "8"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 19,
+    "question": "A box contains 12 red balls and 15 blue balls. How many balls are in the box?",
+    "standard": "2",
+    "correct_answer": "27",
+    "type": "multiple",
+    "incorrect_answers": ["28", "26", "29"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 20,
+    "question": "What is 50 - 19?",
+    "standard": "2",
+    "correct_answer": "31",
+    "type": "multiple",
+    "incorrect_answers": ["30", "33", "35"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 21,
+    "question": "What is the sum of 24 and 18?",
+    "standard": "2",
+    "correct_answer": "42",
+    "type": "multiple",
+    "incorrect_answers": ["40", "44", "41"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 22,
+    "question": "What is 11 x 4?",
+    "standard": "2",
+    "correct_answer": "44",
+    "type": "multiple",
+    "incorrect_answers": ["45", "42", "40"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 23,
+    "question": "What is the product of 9 and 6?",
+    "standard": "2",
+    "correct_answer": "54",
+    "type": "multiple",
+    "incorrect_answers": ["52", "50", "56"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 24,
+    "question": "There are 45 marbles in a box. 18 marbles are red, and the rest are blue. How many blue marbles are there?",
+    "standard": "2",
+    "correct_answer": "27",
+    "type": "multiple",
+    "incorrect_answers": ["26", "28", "25"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 25,
+    "question": "A train travels 60 miles in 1 hour. How far will it travel in 5 hours?",
+    "standard": "2",
+    "correct_answer": "300",
+    "type": "multiple",
+    "incorrect_answers": ["280", "320", "310"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 26,
+    "question": "What is 12 + 9 x 2?",
+    "standard": "2",
+    "correct_answer": "30",
+    "type": "multiple",
+    "incorrect_answers": ["28", "32", "34"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 27,
+    "question": "A farmer has 4 cows. Each cow gives 8 liters of milk per day. How much milk does the farmer get in 3 days?",
+    "standard": "2",
+    "correct_answer": "96",
+    "type": "multiple",
+    "incorrect_answers": ["100", "90", "92"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 28,
+    "question": "If a pizza is divided into 8 equal slices and you eat 3 slices, how many slices are left?",
+    "standard": "2",
+    "correct_answer": "5",
+    "type": "multiple",
+    "incorrect_answers": ["4", "6", "7"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 29,
+    "question": "A box contains 4 packs of cards. Each pack contains 52 cards. How many cards are there in total?",
+    "standard": "2",
+    "correct_answer": "208",
+    "type": "multiple",
+    "incorrect_answers": ["210", "202", "205"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 30,
+    "question": "If you subtract 15 from 75, then multiply the result by 3, what do you get?",
+    "standard": "2",
+    "correct_answer": "180",
+    "type": "multiple",
+    "incorrect_answers": ["170", "190", "160"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 1,
+    "question": "If you have 5 apples and you give 2 to your friend, how many apples are left?",
+    "standard": "2",
+    "correct_answer": "3",
+    "type": "multiple",
+    "incorrect_answers": ["4", "2", "1"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 2,
+    "question": "If a box contains 6 red balls, 5 blue balls, and 4 green balls, what fraction of the total balls are green?",
+    "standard": "2",
+    "correct_answer": "4/15",
+    "type": "multiple",
+    "incorrect_answers": ["1/2", "2/5", "3/7"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 3,
+    "question": "If it takes 3 hours for 4 workers to finish a task, how long will it take for 12 workers to complete the same task?",
+    "standard": "2",
+    "correct_answer": "1 hour",
+    "type": "multiple",
+    "incorrect_answers": ["2 hours", "3 hours", "4 hours"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 4,
+    "question": "How much would you pay for 3 items that cost $5, $7, and $8 each?",
+    "standard": "2",
+    "correct_answer": "$20",
+    "type": "multiple",
+    "incorrect_answers": ["$18", "$22", "$25"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 5,
+    "question": "If you have a rectangle with a length of 8 meters and a width of 5 meters, what is its area?",
+    "standard": "2",
+    "correct_answer": "40 square meters",
+    "type": "multiple",
+    "incorrect_answers": ["30 square meters", "45 square meters", "50 square meters"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 6,
+    "question": "What is the sum of the angles in a triangle?",
+    "standard": "2",
+    "correct_answer": "180 degrees",
+    "type": "multiple",
+    "incorrect_answers": ["90 degrees", "360 degrees", "270 degrees"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 7,
+    "question": "A train travels at 60 km/h. How far will it travel in 4 hours?",
+    "standard": "2",
+    "correct_answer": "240 km",
+    "type": "multiple",
+    "incorrect_answers": ["200 km", "180 km", "300 km"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 8,
+    "question": "A number is increased by 20% to become 240. What was the original number?",
+    "standard": "2",
+    "correct_answer": "200",
+    "type": "multiple",
+    "incorrect_answers": ["180", "220", "250"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 9,
+    "question": "If the perimeter of a square is 48 meters, what is the length of each side?",
+    "standard": "2",
+    "correct_answer": "12 meters",
+    "type": "multiple",
+    "incorrect_answers": ["10 meters", "15 meters", "8 meters"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 10,
+    "question": "In a class of 30 students, 12 are boys. What percentage of the class are boys?",
+    "standard": "2",
+    "correct_answer": "40%",
+    "type": "multiple",
+    "incorrect_answers": ["35%", "50%", "60%"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 11,
+    "question": "If a number is divided by 4 and the result is 8, what is the number?",
+    "standard": "2",
+    "correct_answer": "32",
+    "type": "multiple",
+    "incorrect_answers": ["12", "16", "24"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 12,
+    "question": "What is 5 times the sum of 3 and 7?",
+    "standard": "2",
+    "correct_answer": "50",
+    "type": "multiple",
+    "incorrect_answers": ["40", "30", "20"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 13,
+    "question": "A car travels 100 km in 2 hours. What is its average speed?",
+    "standard": "2",
+    "correct_answer": "50 km/h",
+    "type": "multiple",
+    "incorrect_answers": ["40 km/h", "60 km/h", "70 km/h"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 14,
+    "question": "What is the product of 12 and 15?",
+    "standard": "2",
+    "correct_answer": "180",
+    "type": "multiple",
+    "incorrect_answers": ["150", "200", "170"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 15,
+    "question": "A rectangle has a length of 6 cm and a width of 4 cm. What is the perimeter?",
+    "standard": "2",
+    "correct_answer": "20 cm",
+    "type": "multiple",
+    "incorrect_answers": ["18 cm", "22 cm", "24 cm"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 16,
+    "question": "If a number is doubled and then increased by 6, the result is 18. What is the number?",
+    "standard": "2",
+    "correct_answer": "6",
+    "type": "multiple",
+    "incorrect_answers": ["5", "7", "8"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 17,
+    "question": "What is 25% of 200?",
+    "standard": "2",
+    "correct_answer": "50",
+    "type": "multiple",
+    "incorrect_answers": ["40", "60", "55"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 18,
+    "question": "If the area of a square is 64 square meters, what is the length of one side?",
+    "standard": "2",
+    "correct_answer": "8 meters",
+    "type": "multiple",
+    "incorrect_answers": ["6 meters", "7 meters", "9 meters"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 19,
+    "question": "How much is 10% of 450?",
+    "standard": "2",
+    "correct_answer": "45",
+    "type": "multiple",
+    "incorrect_answers": ["50", "40", "35"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 20,
+    "question": "What is the next number in this sequence: 3, 6, 9, 12, ...",
+    "standard": "2",
+    "correct_answer": "15",
+    "type": "multiple",
+    "incorrect_answers": ["14", "16", "17"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 21,
+    "question": "If the perimeter of a triangle is 30 cm and two sides are 10 cm and 12 cm, what is the length of the third side?",
+    "standard": "2",
+    "correct_answer": "8 cm",
+    "type": "multiple",
+    "incorrect_answers": ["6 cm", "7 cm", "9 cm"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 22,
+    "question": "A box contains 3 red balls, 4 green balls, and 2 yellow balls. What fraction of the balls are yellow?",
+    "standard": "2",
+    "correct_answer": "2/9",
+    "type": "multiple",
+    "incorrect_answers": ["1/3", "2/8", "3/9"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 23,
+    "question": "If you have 5 meters of ribbon and you cut it into 4 equal pieces, how long is each piece?",
+    "standard": "2",
+    "correct_answer": "1.25 meters",
+    "type": "multiple",
+    "incorrect_answers": ["1 meter", "1.5 meters", "2 meters"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 24,
+    "question": "If you have 12 pencils and you give away 3, then buy 7 more, how many pencils do you have now?",
+    "standard": "2",
+    "correct_answer": "16",
+    "type": "multiple",
+    "incorrect_answers": ["15", "17", "14"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 25,
+    "question": "What is the product of 8 and 9?",
+    "standard": "2",
+    "correct_answer": "72",
+    "type": "multiple",
+    "incorrect_answers": ["70", "75", "65"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 26,
+    "question": "What is 60 divided by 5?",
+    "standard": "2",
+    "correct_answer": "12",
+    "type": "multiple",
+    "incorrect_answers": ["10", "15", "14"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 27,
+    "question": "What is the sum of 15, 22, and 30?",
+    "standard": "2",
+    "correct_answer": "67",
+    "type": "multiple",
+    "incorrect_answers": ["60", "70", "65"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 28,
+    "question": "If you subtract 35 from 100, what is the result?",
+    "standard": "2",
+    "correct_answer": "65",
+    "type": "multiple",
+    "incorrect_answers": ["55", "60", "70"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 29,
+    "question": "What is the area of a rectangle that has a length of 7 cm and a width of 5 cm?",
+    "standard": "2",
+    "correct_answer": "35 square cm",
+    "type": "multiple",
+    "incorrect_answers": ["40 square cm", "45 square cm", "50 square cm"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 30,
+    "question": "How many degrees are there in a straight line?",
+    "standard": "2",
+    "correct_answer": "180 degrees",
+    "type": "multiple",
+    "incorrect_answers": ["90 degrees", "360 degrees", "270 degrees"],
+    "difficulty": "hard"
+  }
+]

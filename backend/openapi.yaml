@@ -1,0 +1,838 @@
+openapi: 3.0.1
+info:
+  title: Quiz-App API
+  description: "For this API, you need `Jwt` token in `Authorization` header, for authorization purposes. Example: `Authorization: Bearer <token>`"
+  contact:
+    email: omer.akram2012@gmail.com
+  version: 1.0.0
+externalDocs:
+  description: ""
+  url: ""
+servers:
+  - url: "http://127.0.0.1:30000/"
+    description: localhost server
+
+tags:
+  - name: User
+    description: "User Related Operations"
+  - name: Token
+  - name: Questions
+  - name: Quiz
+  - name: Files
+
+paths:
+   
+  /user/register:
+    post:
+      tags:
+        - User
+      summary: To perform user registration operation
+      operationId: /user/register
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UserSignup"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UserSignup"
+        "400":
+          description: Invalid username or password
+          content: {}
+        "403":
+          description: Forbidden
+          content: {}
+        "405":
+          description: Method not allowed
+          content: {}
+        "415":
+          description: Unsupported Media Type
+          content: {}
+ 
+  /auth/token:
+    post:
+      tags:
+        - Token
+      summary: "To obtain a {access_token, refresh_token} pair for accessing the API"
+      operationId: /auth/token
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LoginRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AccessToken"
+        "400":
+          description: Invalid username or password
+          content: {}
+        "405":
+          description: Method not allowed
+          content: {}
+        "415":
+          description: Unsupported Media Type
+          content: {}
+  /auth/token/refresh:
+    post:
+      tags:
+        - Token
+      summary: To refresh an expired (or not) access_token
+      operationId: /auth/token/refresh
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/TokenRefreshRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AccessToken"
+        "400":
+          description: Invalid refresh_token
+          content: {}
+        "405":
+          description: Method not allowed
+          content: {}
+        "415":
+          description: Unsupported Media Type
+          content: {}
+  /auth/forgotpwd:
+    post:
+      tags:
+        - Token
+      summary: To request a forgotten password
+      operationId: /auth/forgotpwd
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ForgotPasswordRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ForgotPasswordSuccessResponse"
+        "400":
+          description: Could not generate forgot password token.
+          content: {}
+        "405":
+          description: Method not allowed
+          content: {}
+        "415":
+          description: Unsupported Media Type
+          content: {}
+  /auth/forgotpwd/reset:
+    post:
+      tags:
+        - Token
+      summary: To reset a forgotten password
+      operationId: /auth/forgotpwd/reset
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ResetForgotPasswordRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ResetForgotPasswordSuccessResponse"
+        "400":
+          description: Could not change password.
+          content: {}
+        "405":
+          description: Method not allowed
+          content: {}
+        "415":
+          description: Unsupported Media Type
+          content: {}
+  /auth/password/reset:
+    put:
+      tags:
+        - Token
+      summary: To reset user's password
+      operationId: /auth/password/reset
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ResetPasswordRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ResetForgotPasswordSuccessResponse"
+        "400":
+          description: Could not change password.
+          content: {}
+        "405":
+          description: Method not allowed
+          content: {}
+        "415":
+          description: Unsupported Media Type
+          content: {}
+      security:
+        - bearerAuth: []
+  /auth/logout:
+    post:
+      tags:
+        - Token
+      summary: "To logout from device"
+      operationId: /auth/logout
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LogoutRequest"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/LogoutResponse"
+        "400":
+          description: Invalid username or password
+          content: {}
+        "405":
+          description: Method not allowed
+          content: {}
+        "415":
+          description: Unsupported Media Type
+          content: {}
+      security:
+        - bearerAuth: []
+
+  /questions/{quizid}/{standard}/{difficulty}:
+    get:
+      tags: 
+        - Questions
+      summary: Get questions according to requirments.
+      operationId: getquestions
+      parameters:
+        - in: path
+          name: quizid
+          required: true
+          schema:
+            type: string
+          description: create quiz before starts.
+        - in: path
+          name: standard
+          required: true
+          schema:
+            type: string
+          description: Parent category of current sub-category.
+        - in: path
+          name: difficulty
+          required: true
+          schema:
+            type: string
+          description: Parent category of current sub-category.
+      responses:
+        200:
+          description: Ok.
+      security:
+        - bearerAuth: []   
+
+  /quiz:
+    get:
+      tags: 
+        - Quiz
+      summary: Fetch all attempted quizes.
+      parameters:
+        - in: query
+          name: limit   
+          schema:
+            type: integer
+        - in: query
+          name: offset  
+          schema:
+            type: integer
+      responses:
+        200:
+          description: ok.
+        400:
+          description: Bad Request.   
+      security:
+        - bearerAuth: []     
+    post:
+      tags:
+        - Quiz
+      summary: To create a new quiz
+      operationId: addquiz
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ReviewSchema"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ReviewSchema"
+        "400":
+          description: Bad Request.
+          content: {}
+        "403":
+          description: Forbidden
+          content: {}
+        "405":
+          description: Method not allowed
+          content: {}
+        "415":
+          description: Unsupported Media Type
+          content: {}     
+      security:
+        - bearerAuth: []  
+  /quiz/{quizid}:        
+    put:
+      tags:
+        - Quiz
+      summary: update quiz details
+      operationId: updateQuiz
+      parameters:
+        - in: path
+          name: quizid
+          required: true
+          schema:
+            type: string
+          description: The unique id of the quiz.
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AddressSchema"
+        "400":
+          description: Bad Request.
+          content: {}
+        "403":
+          description: Forbidden
+          content: {}
+        "405":
+          description: Method not allowed
+          content: {}
+        "415":
+          description: Unsupported Media Type
+          content: {}     
+      security:
+        - bearerAuth: []
+  /quiz/{quizid}/finish:
+    post:
+      tags:
+        - Quiz
+      summary: complete quiz update
+      operationId: completequiz
+      parameters:
+        - in: path
+          name: quizid
+          required: true
+          schema:
+            type: string
+          description: The unique id of the quiz.
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/DefaultAddressSchema"
+        required: true
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DefaultAddressSchema"
+        "400":
+          description: Bad Request.
+          content: {}
+        "403":
+          description: Forbidden
+          content: {}
+        "405":
+          description: Method not allowed
+          content: {}
+        "415":
+          description: Unsupported Media Type
+          content: {}     
+      security:
+        - bearerAuth: [] 
+    
+  /files/upload/image:
+    post:
+      tags:
+        - Files
+      summary: "Upload image"
+      operationId: /files/upload/image
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              $ref: "#/components/schemas/ImageRequest"
+        required: true
+      responses:
+        "201":
+          description: Image upload successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ImageResponse"
+        "400":
+          description: Can not upload image. Error occured.
+          content: {}
+        "405":
+          description: Method not allowed
+          content: {}
+        "415":
+          description: Unsupported Media Type
+          content: {}
+      
+
+components:
+  schemas:
+    UserSignup:
+      type: object
+      properties:
+        full_name:
+          type: string
+        email:
+          type: string
+          format: email
+        password:
+          type: string   
+        password_confirmation:
+          type: string   
+    UserProfile:
+      type: object
+      properties:
+        full_name:
+          type: string
+    UserProfileImage:
+      type: object
+      properties:
+        image:
+          type: string
+    LoginRequest:
+      required:
+        - email
+        - password
+      type: object
+      properties:
+        email:
+          type: string
+          format: phone
+        password:
+          type: string
+    LogoutRequest:
+      required:
+        - refresh_token
+        - device_token
+      type: object
+      properties:
+        refresh_token:
+          type: string
+        device_token:
+          type: string
+    NotificationSettings:
+      required:
+        - is_turnon
+        - device_token
+      type: object
+      properties:
+        is_turnon:
+          type: boolean
+    LogoutResponse:
+      type: object
+      properties:
+        response:
+          type: string        
+    AccessToken:
+      required:
+        - access_token
+        - refresh_token
+        - ttl
+      type: object
+      properties:
+        access_token:
+          type: string
+        refresh_token:
+          type: string
+        ttl:
+          type: integer
+          format: int64
+          description: Time in seconds for access_token expiry.
+    SocialToken:
+      type: object
+      properties:
+        token:
+          type: string
+        tokenType:
+          type: string
+        device_token:
+          type: string
+    AppleLogin:
+      type: object
+      properties:
+        name:
+          type: string
+        token:
+          type: string
+        device_token:
+          type: string
+    SocialUser:
+      type: object
+      properties:
+        name:
+          type: string
+          format: email
+        token:
+          type: string
+        ttl:
+          type: number
+        refresh_token:
+          type: string
+    TokenRefreshRequest:
+      type: object
+      properties:
+        refresh_token:
+          type: string
+    ForgotPasswordRequest:
+      type: object
+      properties:
+        phone_no:
+          type: string
+    ForgotPasswordSuccessResponse:
+      type: object
+      properties:
+        message:
+          type: string
+    ResetForgotPasswordRequest:
+      type: object
+      properties:
+        phone_no:
+          type: string
+        forgot_pwd_token:
+          type: string
+          minLength: 36
+          maxLength: 36
+        new_password:
+          type: string
+        confirm_new_password:
+          type: string
+    ResetForgotPasswordSuccessResponse:
+      type: object
+      properties:
+        message:
+          type: string
+    ForgotPasswordPhoneRequest:
+      type: object
+      properties:
+        phone:
+          type: string
+          format: phone
+    ResetForgotPasswordPhoneRequest:
+      type: object
+      properties:
+        phone:
+          type: string
+          format: phone
+        forgot_pwd_token:
+          type: string
+          minLength: 36
+          maxLength: 36
+        new_password:
+          type: string
+        confirm_password:
+          type: string   
+    TokenUpgradeRequest:
+      type: object
+      properties:
+        role:
+          type: string
+          enum:
+            - fan
+            - executive
+            - player
+            - coach
+            - referee
+        sport:
+          type: string
+          enum:
+            - basketball
+            - baseball
+    ResetPasswordRequest:
+      type: object
+      properties:
+        old_password:
+          type: string
+        new_password:
+          type: string
+        confirm_password:
+          type: string
+  
+    WishlistSchema:
+     required:
+        - product_id
+     type : object 
+     properties:
+        product_id:
+          type: string
+
+    ProductsSearchSchema:
+     type : object 
+     properties:
+        keyword:
+          type: string
+        categories:
+          type: array
+          items: 
+           type: string
+        brands:
+          type: array 
+          items: 
+            type: string
+        featured_products:
+          type: boolean   
+        promoted_products:
+          type: boolean
+        sort_by:
+          type: string   
+        pricerange:
+          type: object 
+          properties:
+            min_price:
+             type: number
+            max_price:
+             type: number    
+        
+
+    AddressSchema:
+     type : object
+     properties:
+        location:
+          type: object
+          properties:
+             lat :
+               type: string
+             lon :
+               type: string
+        address_title:
+          type: string
+        address_line1:
+          type: string
+        address_line2:
+          type: string
+        area:
+          type: string
+        state:
+          type: string
+    UpdateAddressSchema:
+     type : object 
+     properties:
+        address_id:
+          type: string
+        location:
+          type: object
+          properties:
+             lat : 
+               type: string
+             lon : 
+               type: string  
+        address_title:
+          type: string      
+        address_line1:
+          type: string
+        address_line2:
+          type: string
+        area:
+          type: string
+        state:
+          type: string  
+    DefaultAddressSchema:
+     type : object 
+     properties:
+        wrong_answers:
+          type: integer   
+        corrected_answers:
+          type: integer   
+        attempted_questions:
+          type: integer   
+          
+   
+    ReviewSchema:
+     properties:
+        standard:
+          type: string
+        difficulty:
+          type: string    
+         
+    AddCartSchema:
+     type : object
+     properties:
+       quantity:
+        type : integer 
+       product_id:
+        type : string
+    DeleteCartSchema:
+      type: object 
+      properties:
+        product_id:
+         type: string
+    CheckoutDetailsSchema:
+      type: object
+      properties:
+        shipping:
+         type: object
+         properties:
+           id:
+            type: string
+        delivery:
+         type: object
+         properties:
+           scheduled:
+            type: boolean
+            default : false
+           delivery_date:
+            type: string
+           delivery_time:
+            type: string  
+        contact_info:
+         type: object
+         properties:
+           name:
+            type: string
+           phone:
+            type: string  
+           email:
+            type: string
+    CheckoutSchema:
+      type: object
+      properties:
+        billing_address:
+         type: object
+         properties:
+           first_name:
+            type: string
+           last_name:
+            type: string
+           address_line1:
+            type: string
+           address_line2:
+            type: string
+           area:
+            type: string
+           state:
+            type: string
+
+    CalculateShippingSchema:
+  
+      type: object
+      properties:
+        billing_address:
+         type: object
+         properties:
+           first_name:
+            type: string
+           last_name:
+            type: string
+           address_line1:
+            type: string
+           address_line2:
+            type: string
+           area:
+            type: string
+           state:
+            type: string
+        delivery:
+         type: object
+         properties:
+           delivery_date:
+            type: string
+           delivery_time:
+            type: string  
+        contact_info:
+         type: object
+         properties:
+           name:
+            type: string
+           phone:
+            type: string  
+           email:
+            type: string
+    OrdersCancellationSchema:
+      type: object
+      properties:
+        reason_for_cancellation:
+         type: string
+        description:
+         type: string  
+       
+    ImageRequest:
+      type: object
+      properties:
+        images:
+          type: array
+          items:
+            type: string
+            format: binary
+            maxItems: 4
+    ImageResponse:
+        type: array
+        items:
+          type: string
+    InvoiceRequest:
+      type: object
+      properties:
+        invoice:
+          type: string
+          format: binary
+          maxItems: 1
+    InvoiceResponse:
+      type: string
+    VideoRequest:
+      type: object
+      properties:
+        videos:
+          type: array
+          items:
+            type: string
+            format: binary
+            maxItems: 4
+    VideoResponse:
+        type: array
+        items:
+          type: string
+    
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT

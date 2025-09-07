@@ -1,0 +1,881 @@
+standard 1 EASY
+
+[
+  {
+    "question_no": 1,
+    "question": "What is 1 + 1?",
+    "standard": "1",
+    "correct_answer": "2",
+    "type": "multiple",
+    "incorrect_answers": ["3", "4", "5"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 2,
+    "question": "What is 3 + 2?",
+    "standard": "1",
+    "correct_answer": "5",
+    "type": "multiple",
+    "incorrect_answers": ["4", "6", "7"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 3,
+    "question": "What is 4 + 3?",
+    "standard": "1",
+    "correct_answer": "7",
+    "type": "multiple",
+    "incorrect_answers": ["6", "8", "9"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 4,
+    "question": "What is 5 + 4?",
+    "standard": "1",
+    "correct_answer": "9",
+    "type": "multiple",
+    "incorrect_answers": ["8", "10", "11"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 5,
+    "question": "What is 6 + 3?",
+    "standard": "1",
+    "correct_answer": "9",
+    "type": "multiple",
+    "incorrect_answers": ["7", "8", "10"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 6,
+    "question": "What is 2 + 5?",
+    "standard": "1",
+    "correct_answer": "7",
+    "type": "multiple",
+    "incorrect_answers": ["6", "8", "9"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 7,
+    "question": "What is 8 - 3?",
+    "standard": "1",
+    "correct_answer": "5",
+    "type": "multiple",
+    "incorrect_answers": ["4", "6", "7"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 8,
+    "question": "What is 9 - 4?",
+    "standard": "1",
+    "correct_answer": "5",
+    "type": "multiple",
+    "incorrect_answers": ["3", "6", "7"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 9,
+    "question": "What is 10 - 2?",
+    "standard": "1",
+    "correct_answer": "8",
+    "type": "multiple",
+    "incorrect_answers": ["7", "9", "6"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 10,
+    "question": "What is 5 + 5?",
+    "standard": "1",
+    "correct_answer": "10",
+    "type": "multiple",
+    "incorrect_answers": ["8", "9", "11"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 11,
+    "question": "What is 7 - 3?",
+    "standard": "1",
+    "correct_answer": "4",
+    "type": "multiple",
+    "incorrect_answers": ["5", "6", "3"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 12,
+    "question": "What is 6 + 4?",
+    "standard": "1",
+    "correct_answer": "10",
+    "type": "multiple",
+    "incorrect_answers": ["9", "11", "12"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 13,
+    "question": "What is 4 + 6?",
+    "standard": "1",
+    "correct_answer": "10",
+    "type": "multiple",
+    "incorrect_answers": ["9", "11", "8"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 14,
+    "question": "What is 7 + 2?",
+    "standard": "1",
+    "correct_answer": "9",
+    "type": "multiple",
+    "incorrect_answers": ["8", "10", "7"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 15,
+    "question": "What is 3 + 4?",
+    "standard": "1",
+    "correct_answer": "7",
+    "type": "multiple",
+    "incorrect_answers": ["6", "8", "5"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 16,
+    "question": "What is 5 + 3?",
+    "standard": "1",
+    "correct_answer": "8",
+    "type": "multiple",
+    "incorrect_answers": ["7", "9", "10"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 17,
+    "question": "What is 1 + 3?",
+    "standard": "1",
+    "correct_answer": "4",
+    "type": "multiple",
+    "incorrect_answers": ["5", "3", "6"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 18,
+    "question": "What is 2 + 4?",
+    "standard": "1",
+    "correct_answer": "6",
+    "type": "multiple",
+    "incorrect_answers": ["5", "7", "8"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 19,
+    "question": "What is 8 - 2?",
+    "standard": "1",
+    "correct_answer": "6",
+    "type": "multiple",
+    "incorrect_answers": ["5", "7", "8"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 20,
+    "question": "What is 7 - 5?",
+    "standard": "1",
+    "correct_answer": "2",
+    "type": "multiple",
+    "incorrect_answers": ["1", "3", "4"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 21,
+    "question": "What is 9 - 6?",
+    "standard": "1",
+    "correct_answer": "3",
+    "type": "multiple",
+    "incorrect_answers": ["2", "4", "5"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 22,
+    "question": "What is 6 - 1?",
+    "standard": "1",
+    "correct_answer": "5",
+    "type": "multiple",
+    "incorrect_answers": ["4", "6", "7"],
+    "difficulty": "easy"
+  },
+    {
+    "question_no": 23,
+    "question": "What is 2 + 6?",
+    "standard": "1",
+    "correct_answer": "8",
+    "type": "multiple",
+    "incorrect_answers": ["7", "9", "10"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 24,
+    "question": "What is 3 + 3?",
+    "standard": "1",
+    "correct_answer": "6",
+    "type": "multiple",
+    "incorrect_answers": ["5", "4", "7"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 25,
+    "question": "What is 4 + 5?",
+    "standard": "1",
+    "correct_answer": "9",
+    "type": "multiple",
+    "incorrect_answers": ["8", "7", "10"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 26,
+    "question": "What is 2 + 7?",
+    "standard": "1",
+    "correct_answer": "9",
+    "type": "multiple",
+    "incorrect_answers": ["8", "6", "10"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 27,
+    "question": "What is 6 + 2?",
+    "standard": "1",
+    "correct_answer": "8",
+    "type": "multiple",
+    "incorrect_answers": ["7", "9", "10"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 28,
+    "question": "What is 5 - 1?",
+    "standard": "1",
+    "correct_answer": "4",
+    "type": "multiple",
+    "incorrect_answers": ["3", "2", "5"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 29,
+    "question": "What is 7 + 1?",
+    "standard": "1",
+    "correct_answer": "8",
+    "type": "multiple",
+    "incorrect_answers": ["7", "9", "6"],
+    "difficulty": "easy"
+  },
+  {
+    "question_no": 30,
+    "question": "What is 9 - 7?",
+    "standard": "1",
+    "correct_answer": "2",
+    "type": "multiple",
+    "incorrect_answers": ["3", "1", "4"],
+    "difficulty": "easy"
+  }
+]
+
+
+
+MEDIUM
+
+[
+  {
+     
+    "question_no": 1,
+    "question": "What is 15 + 8?",
+    "standard": "1",
+    "correct_answer": "23",
+    "type": "multiple",
+    "incorrect_answers": ["22", "24", "21"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 2,
+    "question": "What is 10 + 15?",
+    "standard": "1",
+    "correct_answer": "25",
+    "type": "multiple",
+    "incorrect_answers": ["24", "26", "22"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 3,
+    "question": "What is 14 + 9?",
+    "standard": "1",
+    "correct_answer": "23",
+    "type": "multiple",
+    "incorrect_answers": ["22", "24", "25"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 4,
+    "question": "What is 18 - 6?",
+    "standard": "1",
+    "correct_answer": "12",
+    "type": "multiple",
+    "incorrect_answers": ["11", "13", "10"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 5,
+    "question": "What is 12 + 14?",
+    "standard": "1",
+    "correct_answer": "26",
+    "type": "multiple",
+    "incorrect_answers": ["24", "25", "27"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 6,
+    "question": "What is 20 - 9?",
+    "standard": "1",
+    "correct_answer": "11",
+    "type": "multiple",
+    "incorrect_answers": ["12", "10", "13"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 7,
+    "question": "What is 17 + 8?",
+    "standard": "1",
+    "correct_answer": "25",
+    "type": "multiple",
+    "incorrect_answers": ["24", "26", "23"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 8,
+    "question": "What is 21 - 4?",
+    "standard": "1",
+    "correct_answer": "17",
+    "type": "multiple",
+    "incorrect_answers": ["16", "18", "19"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 9,
+    "question": "What is 16 + 5?",
+    "standard": "1",
+    "correct_answer": "21",
+    "type": "multiple",
+    "incorrect_answers": ["22", "20", "19"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 10,
+    "question": "What is 11 + 9?",
+    "standard": "1",
+    "correct_answer": "20",
+    "type": "multiple",
+    "incorrect_answers": ["19", "18", "21"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 11,
+    "question": "What is 30 - 7?",
+    "standard": "1",
+    "correct_answer": "23",
+    "type": "multiple",
+    "incorrect_answers": ["22", "24", "21"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 12,
+    "question": "What is 25 - 11?",
+    "standard": "1",
+    "correct_answer": "14",
+    "type": "multiple",
+    "incorrect_answers": ["13", "15", "16"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 13,
+    "question": "What is 19 + 7?",
+    "standard": "1",
+    "correct_answer": "26",
+    "type": "multiple",
+    "incorrect_answers": ["25", "27", "24"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 14,
+    "question": "What is 10 + 13?",
+    "standard": "1",
+    "correct_answer": "23",
+    "type": "multiple",
+    "incorrect_answers": ["22", "21", "20"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 15,
+    "question": "What is 24 - 6?",
+    "standard": "1",
+    "correct_answer": "18",
+    "type": "multiple",
+    "incorrect_answers": ["17", "16", "19"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 16,
+    "question": "What is 13 + 11?",
+    "standard": "1",
+    "correct_answer": "24",
+    "type": "multiple",
+    "incorrect_answers": ["23", "25", "22"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 17,
+    "question": "What is 12 + 16?",
+    "standard": "1",
+    "correct_answer": "28",
+    "type": "multiple",
+    "incorrect_answers": ["27", "26", "29"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 18,
+    "question": "What is 20 + 3?",
+    "standard": "1",
+    "correct_answer": "23",
+    "type": "multiple",
+    "incorrect_answers": ["24", "22", "21"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 19,
+    "question": "What is 30 - 13?",
+    "standard": "1",
+    "correct_answer": "17",
+    "type": "multiple",
+    "incorrect_answers": ["16", "18", "19"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 20,
+    "question": "What is 15 + 14?",
+    "standard": "1",
+    "correct_answer": "29",
+    "type": "multiple",
+    "incorrect_answers": ["28", "30", "27"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 21,
+    "question": "What is 18 + 10?",
+    "standard": "1",
+    "correct_answer": "28",
+    "type": "multiple",
+    "incorrect_answers": ["27", "29", "30"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 22,
+    "question": "What is 22 - 8?",
+    "standard": "1",
+    "correct_answer": "14",
+    "type": "multiple",
+    "incorrect_answers": ["13", "12", "15"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 23,
+    "question": "What is 27 - 4?",
+    "standard": "1",
+    "correct_answer": "23",
+    "type": "multiple",
+    "incorrect_answers": ["24", "22", "25"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 24,
+    "question": "What is 26 + 2?",
+    "standard": "1",
+    "correct_answer": "28",
+    "type": "multiple",
+    "incorrect_answers": ["29", "27", "30"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 25,
+    "question": "What is 23 + 7?",
+    "standard": "1",
+    "correct_answer": "30",
+    "type": "multiple",
+    "incorrect_answers": ["31", "32", "29"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 26,
+    "question": "What is 28 - 3?",
+    "standard": "1",
+    "correct_answer": "25",
+    "type": "multiple",
+    "incorrect_answers": ["24", "23", "26"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 27,
+    "question": "What is 18 + 8?",
+    "standard": "1",
+    "correct_answer": "26",
+    "type": "multiple",
+    "incorrect_answers": ["27", "25", "28"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 28,
+    "question": "What is 22 + 9?",
+    "standard": "1",
+    "correct_answer": "31",
+    "type": "multiple",
+    "incorrect_answers": ["30", "32", "29"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 29,
+    "question": "What is 11 + 12?",
+    "standard": "1",
+    "correct_answer": "23",
+    "type": "multiple",
+    "incorrect_answers": ["22", "24", "21"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 30,
+    "question": "What is 20 + 5?",
+    "standard": "1",
+    "correct_answer": "25",
+    "type": "multiple",
+    "incorrect_answers": ["24", "26", "23"],
+    "difficulty": "medium"
+  },
+  {
+     
+    "question_no": 1,
+    "question": "What is 123 + 456?",
+    "standard": "1",
+    "correct_answer": "579",
+    "type": "multiple",
+    "incorrect_answers": ["578", "580", "600"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 2,
+    "question": "What is 150 - 87?",
+    "standard": "1",
+    "correct_answer": "63",
+    "type": "multiple",
+    "incorrect_answers": ["64", "62", "65"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 3,
+    "question": "What is 14 × 6?",
+    "standard": "1",
+    "correct_answer": "84",
+    "type": "multiple",
+    "incorrect_answers": ["83", "85", "86"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 4,
+    "question": "What is 144 ÷ 12?",
+    "standard": "1",
+    "correct_answer": "12",
+    "type": "multiple",
+    "incorrect_answers": ["13", "11", "10"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 5,
+    "question": "What is 99 + 102?",
+    "standard": "1",
+    "correct_answer": "201",
+    "type": "multiple",
+    "incorrect_answers": ["200", "202", "203"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 6,
+    "question": "What is 175 - 68?",
+    "standard": "1",
+    "correct_answer": "107",
+    "type": "multiple",
+    "incorrect_answers": ["106", "108", "110"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 7,
+    "question": "What is 12 × 13?",
+    "standard": "1",
+    "correct_answer": "156",
+    "type": "multiple",
+    "incorrect_answers": ["155", "157", "160"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 8,
+    "question": "What is 432 ÷ 24?",
+    "standard": "1",
+    "correct_answer": "18",
+    "type": "multiple",
+    "incorrect_answers": ["17", "19", "20"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 9,
+    "question": "What is 53 × 8?",
+    "standard": "1",
+    "correct_answer": "424",
+    "type": "multiple",
+    "incorrect_answers": ["423", "425", "430"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 10,
+    "question": "What is 375 ÷ 15?",
+    "standard": "1",
+    "correct_answer": "25",
+    "type": "multiple",
+    "incorrect_answers": ["24", "26", "30"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 11,
+    "question": "What is 154 + 289?",
+    "standard": "1",
+    "correct_answer": "443",
+    "type": "multiple",
+    "incorrect_answers": ["442", "444", "450"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 12,
+    "question": "What is 75 × 12?",
+    "standard": "1",
+    "correct_answer": "900",
+    "type": "multiple",
+    "incorrect_answers": ["899", "905", "910"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 13,
+    "question": "What is 555 - 348?",
+    "standard": "1",
+    "correct_answer": "207",
+    "type": "multiple",
+    "incorrect_answers": ["206", "208", "210"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 14,
+    "question": "What is 289 + 556?",
+    "standard": "1",
+    "correct_answer": "845",
+    "type": "multiple",
+    "incorrect_answers": ["840", "846", "850"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 15,
+    "question": "What is 36 × 25?",
+    "standard": "1",
+    "correct_answer": "900",
+    "type": "multiple",
+    "incorrect_answers": ["899", "901", "905"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 16,
+    "question": "What is 700 ÷ 25?",
+    "standard": "1",
+    "correct_answer": "28",
+    "type": "multiple",
+    "incorrect_answers": ["27", "29", "30"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 17,
+    "question": "What is 96 × 9?",
+    "standard": "1",
+    "correct_answer": "864",
+    "type": "multiple",
+    "incorrect_answers": ["860", "868", "870"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 18,
+    "question": "What is 512 ÷ 16?",
+    "standard": "1",
+    "correct_answer": "32",
+    "type": "multiple",
+    "incorrect_answers": ["31", "33", "34"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 19,
+    "question": "What is 625 ÷ 25?",
+    "standard": "1",
+    "correct_answer": "25",
+    "type": "multiple",
+    "incorrect_answers": ["24", "26", "27"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 20,
+    "question": "What is 47 × 18?",
+    "standard": "1",
+    "correct_answer": "846",
+    "type": "multiple",
+    "incorrect_answers": ["845", "850", "855"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 21,
+    "question": "What is 625 + 777?",
+    "standard": "1",
+    "correct_answer": "1402",
+    "type": "multiple",
+    "incorrect_answers": ["1401", "1403", "1405"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 22,
+    "question": "What is 150 + 222?",
+    "standard": "1",
+    "correct_answer": "372",
+    "type": "multiple",
+    "incorrect_answers": ["371", "373", "375"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 23,
+    "question": "What is 725 ÷ 25?",
+    "standard": "1",
+    "correct_answer": "29",
+    "type": "multiple",
+    "incorrect_answers": ["28", "30", "31"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 24,
+    "question": "What is 121 + 484?",
+    "standard": "1",
+    "correct_answer": "605",
+    "type": "multiple",
+    "incorrect_answers": ["604", "606", "610"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 25,
+    "question": "What is 112 × 8?",
+    "standard": "1",
+    "correct_answer": "896",
+    "type": "multiple",
+    "incorrect_answers": ["895", "900", "905"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 26,
+    "question": "What is 342 ÷ 18?",
+    "standard": "1",
+    "correct_answer": "19",
+    "type": "multiple",
+    "incorrect_answers": ["18", "20", "21"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 27,
+    "question": "What is 246 + 378?",
+    "standard": "1",
+    "correct_answer": "624",
+    "type": "multiple",
+    "incorrect_answers": ["623", "625", "630"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 28,
+    "question": "What is 915 - 578?",
+    "standard": "1",
+    "correct_answer": "337",
+    "type": "multiple",
+    "incorrect_answers": ["336", "338", "340"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 29,
+    "question": "What is 274 × 18?",
+    "standard": "1",
+    "correct_answer": "4932",
+    "type": "multiple",
+    "incorrect_answers": ["4930", "4935", "4950"],
+    "difficulty": "hard"
+  },
+  {
+     
+    "question_no": 30,
+    "question": "What is 962 ÷ 14?",
+    "standard": "1",
+    "correct_answer": "68.71",
+    "type": "multiple",
+    "incorrect_answers": ["68.70", "69", "67"],
+    "difficulty": "hard"
+  }
+]
